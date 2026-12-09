@@ -8,6 +8,9 @@ Unreleased
 -   Drop support for Python 3.7, 3.8, and 3.9.
 -   Update minimum MarkupSafe version to >= 3.0.
 -   Update minimum Babel version to >= 2.17.
+-   The Babel extractor keeps translator comment tags in extracted comments,
+    matching Babel's own extractors. Babel's ``strip_comment_tags`` option
+    controls stripping. :issue:`2288`
 -   Deprecate the ``__version__`` attribute. Use feature detection or
     ``importlib.metadata.version("jinja2")`` instead.
 -   Use modern packaging metadata with ``pyproject.toml`` instead of ``setup.cfg``.
